@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kulwinder Singh — Digital Business Card</title>
+<meta name="description" content="Kulwinder Singh, Sales Representative, Royal LePage Signature Realty — Brampton & GTA real estate. Tap to call, WhatsApp, or save my contact.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://card.kulwindersingh.ca/">
+<meta property="og:title" content="Kulwinder Singh — Digital Business Card">
+<meta property="og:description" content="Sales Representative, Royal LePage Signature Realty. Brampton & GTA — buying, selling & leasing. Tap to call, WhatsApp, or save my contact.">
+<meta property="og:image" content="https://card.kulwindersingh.ca/card-photo.jpg">
+<meta property="og:image:width" content="1050">
+<meta property="og:image:height" content="600">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kulwinder Singh — Digital Business Card">
+<meta name="twitter:description" content="Sales Representative, Royal LePage Signature Realty. Brampton & GTA — buying, selling & leasing.">
+<meta name="twitter:image" content="https://card.kulwindersingh.ca/card-photo.jpg">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#FBF8F3; font-family:-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#414141; min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:24px 16px; }
+  .scene { width:min(92vw, 560px); perspective:1400px; }
+  .card { position:relative; width:100%; aspect-ratio:1050/600; transform-style:preserve-3d; transition:transform .7s cubic-bezier(.4,.1,.2,1); cursor:pointer; }
+  .card.flipped { transform:rotateY(180deg); }
+  .face { position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden; border-radius:14px; overflow:hidden; box-shadow:0 18px 40px rgba(65,65,65,.25); }
+  .face img { width:100%; height:100%; display:block; object-fit:cover; }
+  .face.back { transform:rotateY(180deg); }
+  .hint { margin-top:14px; font-size:14px; color:#385860; text-align:center; letter-spacing:.02em; }
+  .side-label { font-weight:600; }
+  .buttons { margin-top:22px; display:flex; flex-wrap:wrap; gap:10px; justify-content:center; max-width:560px; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:12px 18px; border-radius:999px; text-decoration:none; font-size:15px; font-weight:600; border:1.5px solid #385860; color:#385860; background:#fff; transition:background .15s, color .15s; }
+  .btn:active { transform:scale(.97); }
+  .btn.primary { background:#385860; color:#FBF8F3; }
+  .btn svg { width:17px; height:17px; flex:none; }
+  .name { margin-top:26px; text-align:center; }
+  .name h1 { font-size:21px; font-weight:700; }
+  .name p { font-size:14px; color:#6b6b6b; margin-top:3px; }
+</style>
+</head>
+<body>
+  <div class="scene">
+    <div class="card" id="card" role="button" aria-label="Flip the card" tabindex="0">
+      <div class="face front"><img src="/card-photo.jpg" alt="Kulwinder Singh — photo side of the business card" fetchpriority="high"></div>
+      <div class="face back"><img src="/card-info.jpg" alt="Kulwinder Singh — contact details side of the business card" loading="lazy"></div>
+    </div>
+  </div>
+  <p class="hint">Tap the card to flip it · <span class="side-label" id="sideLabel">Photo side</span></p>
+
+  <div class="name">
+    <h1>Kulwinder Singh</h1>
+    <p>Sales Representative · Royal LePage Signature Realty</p>
+  </div>
+
+  <nav class="buttons">
+    <a class="btn primary" href="tel:+16477199984">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+      Call
+    </a>
+    <a class="btn" href="https://wa.me/16477199984" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+      WhatsApp
+    </a>
+    <a class="btn" href="/Kulwinder-Singh.vcf" id="saveContact">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3v10.6l3.6-3.6L17 11.4l-5 5-5-5 1.4-1.4L11 13.6V3h1zM5 19h14v2H5z" transform="rotate(180 12 12)"/></svg>
+      Save Contact
+    </a>
+    <a class="btn" href="https://kulwindersingh.ca" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7 6h-3a15 15 0 0 0-1.3-3.3A8 8 0 0 1 19 8zM12 4a13 13 0 0 1 1.9 4H10A13 13 0 0 1 12 4zM5 8a8 8 0 0 1 4.3-3.3A15 15 0 0 0 8 8H5zm-1 4a8 8 0 0 1 .3-2h3.5a17 17 0 0 0 0 4H4.3a8 8 0 0 1-.3-2zm1 6a8 8 0 0 1 4.3 3.3A15 15 0 0 0 8 16H5zm7 2a13 13 0 0 1-1.9-4h3.8A13 13 0 0 1 12 20zm2.7-.3A15 15 0 0 0 16 16h3a8 8 0 0 1-4.3 3.7zM16.2 14a17 17 0 0 0 0-4h3.5a8 8 0 0 1 0 4h-3.5z"/></svg>
+      Website
+    </a>
+    <a class="btn" href="mailto:kulwinder_singh@royallepage.ca">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      Email
+    </a>
+  </nav>
+
+<script>
+  var card = document.getElementById('card');
+  var label = document.getElementById('sideLabel');
+  function flip() {
+    card.classList.toggle('flipped');
+    label.textContent = card.classList.contains('flipped') ? 'Info side' : 'Photo side';
+  }
+  card.addEventListener('click', flip);
+  card.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
+  if (/Android/.test(navigator.userAgent)) {
+    document.getElementById('saveContact').href = 'intent:#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.dir%2Fcontact;S.name=Kulwinder%20Singh;S.phone=6477199984;S.email=kulwinder_singh%40royallepage.ca;S.company=Royal%20LePage%20Signature%20Realty;S.job_title=Sales%20Representative;S.browser_fallback_url=https%3A%2F%2Fcard.kulwindersingh.ca%2FKulwinder-Singh.vcf;end';
+  }
+  document.getElementById('saveContact').addEventListener('click', function(){
+    document.querySelector('.hint').textContent = 'If a contact file downloaded, tap that file and your phone will add me to your contacts.';
+  });
+</script>
+</body>
+</html>
